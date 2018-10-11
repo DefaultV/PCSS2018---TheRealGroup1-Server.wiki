@@ -1,1 +1,1 @@
-stuff
+[See the Lobby.java docs](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Lobby.java)
