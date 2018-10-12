@@ -7,8 +7,8 @@ Different UML diagrams of the project<br>
 * [UML, Use Case & Sequence]()<br>
 
 ### Communication protocol<br>
-(TCP, Client -> server commands):<br>
-* [Communication and commands]()<br>
+Client & Server commands, with protocol:<br>
+* [Communication and commands](Commands)<br>
 
 ### Documentation<br>
 Below is the documentation for the classes included in the project.<br>
