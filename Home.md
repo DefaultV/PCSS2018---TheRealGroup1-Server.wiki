@@ -1,7 +1,11 @@
-### Getting started<br>
+### Getting Started<br>
 Downloading and running the program<br>
+* [Download & Run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions)<br>
 
-Overview:<br>
-UML / Use case / Sequence diagram:<br>
-Download/Install/run:<br>
-Communication protocol (TCP, Client -> server commands):<br>
+### UML Diagrams<br>
+Different UML diagrams of the project<br>
+* [UML, Use Case & Sequence]()<br>
+
+### Communication protocol<br>
+(TCP, Client -> server commands):<br>
+* [Communication and commands]()<br>
