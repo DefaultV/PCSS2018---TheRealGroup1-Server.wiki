@@ -6,7 +6,7 @@ _To Join a lobby, if no lobby with specified name exist, a lobby will be created
 * /Leave<br>
 _To leave your current lobby_<br>
 * /Roll /r ndm+modifier<br>
-To roll a dice, where n is equal to the number of dice to roll and m is equal to the number of sides of the dice. n can be ommited or below 99, and 0 &lt; m &lt; 999<br>
+_To roll a dice, where n is equal to the number of dice to roll and m is equal to the number of sides of the dice. n can be ommited or below 99, and 0 &lt; m &lt; 999_<br>
 * /Setname arg<br>
 _Changes your nickname to the arg_<br>
 * /Whisper /w arg message<br>
