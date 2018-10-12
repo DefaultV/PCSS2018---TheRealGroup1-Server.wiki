@@ -1,3 +1,3 @@
 ### Game Class <br>
 # Constructor
-**Game(_List&lt;ClientThread&gt;_)**
+Game(_List&lt;ClientThread&gt;_)
