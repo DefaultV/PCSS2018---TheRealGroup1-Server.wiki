@@ -1,4 +1,4 @@
-# ClientThread Class
+# Server Class
 ## Methods
 |   |   |   |
 |---|---|---|
