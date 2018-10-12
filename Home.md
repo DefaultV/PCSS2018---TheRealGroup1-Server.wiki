@@ -1,4 +1,4 @@
-**Getting started**<br>
+**###Getting started###**<br>
 Downloading and running the program<br>
 
 Overview:<br>
