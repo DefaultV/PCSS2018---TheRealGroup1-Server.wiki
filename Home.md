@@ -1,7 +1,7 @@
 ### Getting Started<br>
 For the client instructions, go here:<br>
 * [Client wiki](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki)<br><br>
-## Running the server
+### Running the server
 Downloading and running the server<br>
 * [Download & Run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions)<br>
 
