@@ -3,5 +3,8 @@
 Game(_List&lt;ClientThread&gt;_)<br>
 
 ## Methods
-|String|GetRules()|
-| | |
+|   |   |
+|---|---|
+| String  |   |
+|   |   |
+|   |   |
