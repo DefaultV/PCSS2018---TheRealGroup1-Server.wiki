@@ -7,7 +7,7 @@ Downloading and running the server<br>
 
 ### UML Diagrams<br>
 Different UML diagrams of the project<br>
-* [UML, Use Case & Sequence](UML)<br>
+* [UML, Class, Use Case & Sequence](UML)<br>
 
 ### Communication protocol<br>
 Client & Server commands, with protocol:<br>
