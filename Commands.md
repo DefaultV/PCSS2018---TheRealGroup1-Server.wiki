@@ -1,7 +1,7 @@
 # Commands and protocol<br>
 Displayed here is the list of commands to be used for the client.<br>
 The server & client are both using TCP protocol to communiate.<br>
-* /join arg<br>
+### * /join arg<br>
 _To Join a lobby, if no lobby with specified name exist, a lobby will be created_<br>
 * /leave<br>
 _To leave your current lobby_<br>
