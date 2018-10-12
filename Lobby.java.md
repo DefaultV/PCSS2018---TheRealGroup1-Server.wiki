@@ -15,5 +15,3 @@
 | void  | RemovePlayerFromList(_ClientThread_)  | _Removes a player from the ClientThread list of the Lobby_  |
 | int  | GetPlayerCount()  | _Returns the amount of players in the Lobby_  |
 | void  | InitGame()  | _Initiates a new `Game` object and sets that object as the attached Game object_  |
-|   |   |   |
-|   |   |   |
