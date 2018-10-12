@@ -5,6 +5,6 @@ Game(_List&lt;ClientThread&gt;_)<br>
 ## Methods
 |   |   |
 |---|---|
-| String  |   |
-|   |   |
+| String  | GetRules()  |
+| List&lt;ClientThread&gt;  | GetPlayers()  |
 |   |   |
