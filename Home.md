@@ -4,7 +4,7 @@ Downloading and running the program<br>
 
 ### UML Diagrams<br>
 Different UML diagrams of the project<br>
-* [UML, Use Case & Sequence]()<br>
+* [UML, Use Case & Sequence](UML)<br>
 
 ### Communication protocol<br>
 Client & Server commands, with protocol:<br>
