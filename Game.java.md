@@ -1,8 +1,8 @@
 # Game Class
 ## Constructor
-|   |
-|---|
-| Game(_List&lt;ClientThread&gt;_)<br> |
+|   |   |
+|---|---|
+| Game(_List&lt;ClientThread&gt;_)<br> | _Creates a new Game object with a list of > ClientThreads_  |
 
 ## Methods
 |   |   |   |
