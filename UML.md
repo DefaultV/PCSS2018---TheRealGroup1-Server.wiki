@@ -7,5 +7,5 @@
 Check the clientside for this diagram, since the server wouldn't have any.
 
 ### Displayed is the Sequence diagram for the client & server.
-The sequence diagram is in a pdf file format because an image would be too large to display here.
+The sequence diagram is in a pdf file format because an image would be too large to display here.<br>
 [Sequence Diagram](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/ServerProgrammingMiniProject_-_Sequence_Diagram.pdf)
