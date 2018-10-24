@@ -5,9 +5,10 @@ For the client instructions, go here:<br>
 Downloading and running the server<br>
 * [Download & Run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions)<br>
 
-### UML Diagrams<br>
+### UML Diagrams & Scrum<br>
 Different UML diagrams of the project<br>
 * [UML, Class, Use Case & Sequence](UML)<br>
+* [Scrum documentation](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Scrum)
 
 ### Communication protocol<br>
 Client & Server commands, with protocol:<br>
