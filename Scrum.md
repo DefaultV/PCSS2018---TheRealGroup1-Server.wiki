@@ -1,5 +1,6 @@
 # Scrum
-
+This was mostly done using yellow stickers to plan the backlog, in-progress and done categories.<br>
+The images below will show the progress of the sprints and what changed between them, (Note, this can also be followed in the git commit history.)
 ## Planning backlog of first scrum
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181001_151530.jpg)
 ## First sprint
