@@ -4,11 +4,9 @@
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181001_151530.jpg)
 ## Second scrum
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181008_133321.jpg)
-## Third scrum
-![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181009_093246.jpg)
-##
+## Third
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181009_093249.jpg)
-##
+## Fourth
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181010_090937.jpg)
 ##
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181010_124955.jpg)
