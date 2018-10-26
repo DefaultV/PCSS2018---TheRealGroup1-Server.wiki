@@ -1,4 +1,0 @@
-# UML diagram 
-### Displayed is the UML for the server.
-
-![](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/blob/master/Capture.PNG)
