@@ -1,5 +1,5 @@
 ## Compiling and running the Server
-### Command-line / Terminal
+### Source-code Command-line / Terminal
 * `git clone` The repository to a folder
 * `javac` Compile the files in the src/Server folder
 * `java` Launch the Server.Server with `ip` and `port` as first and second argument
