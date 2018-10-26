@@ -1,9 +1,9 @@
 ### Getting Started<br>
 For the client instructions, go here:<br>
 * [Client wiki](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki)<br>
-### Running the server
+### Installing & Running the server
 Compiling/Downloading and running the server<br>
-* [Download & Run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions)<br>
+* [Install & Run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions)<br>
 
 ### UML Diagrams & Scrum<br>
 Different UML diagrams of the project<br>
