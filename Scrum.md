@@ -16,7 +16,6 @@ This image is from October 10th.
 ## Fourth sprint
 This image and the next, is from October 11th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181011_114209.jpg)
-## Fifth
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181011_144516.jpg)
 ## Finalize with last backlog
 This image is from October 12th.
