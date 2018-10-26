@@ -14,13 +14,13 @@ This image is from October 9th.
 This image is from October 10th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181010_124955.jpg)
 ## Fourth sprint
-This image is from October 11th.
+This image and the next, is from October 11th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181011_114209.jpg)
 ## Fifth
-This image is from October 12th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181011_144516.jpg)
 ## Finalize with last backlog
-This image is from
+This image is from October 12th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181012_124249.jpg)
 ## Last sprint and final scrum
+This image is from October 15th.
 ![](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/blob/master/wiki/IMG_20181015_121032.jpg)
