@@ -8,6 +8,6 @@ An example could be; `java Server.Server 127.0.0.1 8080`
 ## Binary
 * `Download` the `Server.jar` binary<br>
 * `java -jar` the `Server.jar` to launch it, remember to apply the `ip` and `port` arguments as the first and second.<br>
-An example could be; `jav -jar Server.jar 127.0.0.1 8080`
+An example could be; `java -jar Server.jar 127.0.0.1 8080`
 ## Installing the Client
 See [Client wiki](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki) for the client documentation
